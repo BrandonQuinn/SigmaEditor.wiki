@@ -25,7 +25,9 @@ Location and file name: config/entities.conf
 
 ```
 {
-	"entityTypes": ["Players", "Spawn Points", "Particle Effects", "Inanimate Objects", 
-		"Brushes", "Animate Objects", "Sounds", "Lights"]
+	"entityTypes": ["Players", "Spawn Points", 
+		"Particle Effects", "Inanimate Objects", 
+		"Brushes", "Animate Objects", 
+		"Sounds", "Lights"]
 }
 ```
