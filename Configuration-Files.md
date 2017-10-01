@@ -14,3 +14,5 @@ Location and file name: config/general.conf
 	}
 }
 ```
+
+The actual values can be what ever you want for where assets will be stored.
