@@ -16,3 +16,16 @@ Location and file name: config/general.conf
 ```
 
 The actual values can be what ever you want for where assets will be stored.
+
+# Entity Configuration
+
+Location and file name: config/entities.conf
+
+## Structure
+
+```
+{
+	"entityTypes": ["Players", "Spawn Points", "Particle Effects", "Inanimate Objects", 
+		"Brushes", "Animate Objects", "Sounds", "Lights"]
+}
+```
