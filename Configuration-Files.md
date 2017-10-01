@@ -9,7 +9,7 @@ Location and file name: config/general.conf
 	"assetDirectories": {
 		"gameDefaultAssetsDirectory_WIN":"./assets",
 		"gameDefaultAssetsDirectory_MAC":"./assets",
-			"gameDefaultAssetsDirectory_LINUX":"./assets",
+		"gameDefaultAssetsDirectory_LINUX":"./assets",
 		"gameAssetsDirectory":"./assets"
 	}
 }
