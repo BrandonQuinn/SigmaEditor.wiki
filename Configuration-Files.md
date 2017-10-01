@@ -5,6 +5,7 @@ Location and file name: config/general.conf
 ## Structure
 
 `
+
 {
 	"assetDirectories": {
 		"gameDefaultAssetsDirectory_WIN":"./assets",
