@@ -31,3 +31,5 @@ Location and file name: config/entities.conf
 		"Sounds", "Lights"]
 }
 ```
+
+This isn't really something that you should change unless a new type of entity is created in the actual engine that can then be implemented in to the editor. The current values are not final.
