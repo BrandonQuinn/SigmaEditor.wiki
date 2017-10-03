@@ -1,8 +1,12 @@
 # Project Configuration (per project)
 
+This is very much in development and many changes are to come.
+
 ```
 {
-\t
+	"projectName": string,
+	"worldWidth": integer,
+	"worldHeight": integer,
 }
 ```
 
@@ -15,10 +19,10 @@ Location and file name: config/general.conf
 ```
 {
 	"assetDirectories": {
-		"gameDefaultAssetsDirectory_WIN":"./assets",
-		"gameDefaultAssetsDirectory_MAC":"./assets",
-		"gameDefaultAssetsDirectory_LINUX":"./assets",
-		"gameAssetsDirectory":"./assets"
+		"gameDefaultAssetsDirectory_WIN": string,
+		"gameDefaultAssetsDirectory_MAC": string,
+		"gameDefaultAssetsDirectory_LINUX": string,
+		"gameAssetsDirectory": string
 	}
 }
 ```
@@ -33,10 +37,7 @@ Location and file name: config/entities.conf
 
 ```
 {
-	"entityTypes": ["Players", "Spawn Points", 
-		"Particle Effects", "Inanimate Objects", 
-		"Brushes", "Animate Objects", 
-		"Sounds", "Lights"]
+	"entityTypes": array of strings
 }
 ```
 
