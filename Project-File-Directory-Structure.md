@@ -6,3 +6,7 @@ cwd/assets/images
 cwd/assets/sounds
 cwd/logs
 ```
+
+# Files
+
+cwd/project.conf
