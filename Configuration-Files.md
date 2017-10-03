@@ -1,3 +1,11 @@
+# Project Configuration (per project)
+
+```
+{
+\t
+}
+```
+
 # General Configuration
 
 Location and file name: config/general.conf
