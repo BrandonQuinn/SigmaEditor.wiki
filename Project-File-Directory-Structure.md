@@ -3,6 +3,7 @@ cwd = current working directory, or rather the project directory where it was cr
 ```
 cwd/assets
 cwd/assets/images
+cwd/assets/images
 cwd/assets/sounds
 cwd/logs
 ```
