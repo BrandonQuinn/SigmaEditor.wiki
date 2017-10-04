@@ -11,5 +11,5 @@ cwd/logs
 # Files
 
 ```
-cwd/project.conf
+cwd/project.config
 ```
