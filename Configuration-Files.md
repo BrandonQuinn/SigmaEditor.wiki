@@ -7,6 +7,12 @@ This is very much in development and many changes are to come.
 	"projectName": string,
 	"worldWidth": integer,
 	"worldHeight": integer,
+	"textureList": [
+		{"name": string, "filename": string}
+	],
+	"soundList": [
+		{"name": string, "filename": string}
+	]
 }
 ```
 
