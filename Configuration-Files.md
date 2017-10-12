@@ -1,4 +1,4 @@
-# Project Configuration (per project)
+## Project Configuration (per project)
 
 This is very much in development and many changes are to come.
 
@@ -19,7 +19,7 @@ This is very much in development and many changes are to come.
 }
 ```
 
-# Editor Configuration
+## Editor Configuration
 
 File is located at ./conf/editor.config
 
