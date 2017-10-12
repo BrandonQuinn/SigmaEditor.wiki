@@ -12,6 +12,9 @@ This is very much in development and many changes are to come.
 	],
 	"soundList": [
 		{"name": string, "filename": string}
+	],
+	"textureLayers": [
+		{"index": integer}
 	]
 }
 ```
