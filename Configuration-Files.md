@@ -18,3 +18,15 @@ This is very much in development and many changes are to come.
 	]
 }
 ```
+
+# Editor Configuration
+
+File is located at ./conf/editor.config
+
+```
+{
+	"recentProjects": [
+		{"name": string, "path": string}
+	]
+]
+```
