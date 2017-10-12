@@ -15,6 +15,11 @@ This is very much in development and many changes are to come.
 	],
 	"textureLayers": [
 		{"index": integer}
+	],
+	"assetLayers": [
+		"sounds": [
+			{"name", string, "filename"}
+		]
 	]
 }
 ```
