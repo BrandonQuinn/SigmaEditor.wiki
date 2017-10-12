@@ -17,9 +17,11 @@ This is very much in development and many changes are to come.
 		{"index": integer}
 	],
 	"assetLayers": [
-		"sounds": [
-			{"name", string, "filename"}
-		]
+		{
+			"sounds": [
+				{"name": string, "filename": string}
+			]
+		}
 	]
 }
 ```
