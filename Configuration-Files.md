@@ -18,6 +18,7 @@ This is very much in development and many changes are to come.
 	],
 	"assetLayers": [
 		{
+			"index": integer,
 			"sounds": [
 				{"name": string, "filename": string}
 			]
