@@ -3,6 +3,7 @@ Ignore left-most and right-most brackets for the key.
 ## Editor
 
 * [SPACE] Shift the editor/game world around
+* [S] Switch to selection tool
 
 ## Texture Painting
 
