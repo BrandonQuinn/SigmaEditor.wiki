@@ -20,7 +20,17 @@ This is very much in development and many changes are to come.
 		{
 			"index": integer,
 			"sounds": [
-				{"name": string, "filename": string}
+				{
+					"name": string, 
+					"filename": string, 
+					"xpos": float, "ypos": float
+				}
+			],
+			"spawnPoints": [
+				{
+					"team": integer, 
+					"xpos": float, "ypos": float
+				}
 			]
 		}
 	]
