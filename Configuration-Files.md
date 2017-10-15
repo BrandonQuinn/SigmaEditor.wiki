@@ -7,6 +7,9 @@ This is very much in development and many changes are to come.
 	"projectName": string,
 	"worldWidth": integer,
 	"worldHeight": integer,
+	"scripts": [
+		{"filename": string}
+	],
 	"textureList": [
 		{"name": string, "filename": string}
 	],
