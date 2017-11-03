@@ -3,23 +3,21 @@
 This is very much in development and many changes are to come.
 
 ```
-{
-	"projectName": string,
-	"worldWidth": integer,
-	"worldHeight": integer,
-	"decals": [
-		{"name": string, "filename": string}
-	],
-	"scripts": [
-		{"filename": string}
-	],
-	"textures": [
-		{"name": string, "filename": string}
-	],
-	"sounds": [
-		{"name": string, "filename": string}
-	]
-}
+"projectName": string,	
+"worldWidth": integer,	
+"worldHeight": integer,
+"decals": [
+	{"name": string, "filename": string}
+],
+"scripts": [
+	{"filename": string}
+],
+"textures": [
+	{"name": string, "filename": string}
+],
+"sounds": [
+	{"name": string, "filename": string}
+]
 ```
 
 ## Scene Configuration
