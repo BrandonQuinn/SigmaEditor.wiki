@@ -13,16 +13,28 @@ This is very much in development and many changes are to come.
 	"scripts": [
 		{"filename": string}
 	],
-	"textureList": [
+	"textures": [
 		{"name": string, "filename": string}
 	],
-	"soundList": [
+	"sounds": [
 		{"name": string, "filename": string}
-	],
-	"textureLayers": [
-		{"index": integer}
-	],
-	"assetLayers": [
+	]
+}
+```
+
+## Scene Configuration
+
+This is a big one, each scene has no real assets included other than image for the ground textures. Everything else is a config value in it's configuration. The scene configuration has a list of EVERYTHING in the scene and the properties required for those things.
+
+```
+"name": string,
+"width": long,
+"height": long,
+"creationDate": string,
+"textureLayers": [
+	{"index": integer}
+],
+"assetLayers": [
 			"name": string,
 			"index": integer,
 			"sounds": [
@@ -41,7 +53,6 @@ This is very much in development and many changes are to come.
 		}
 	]
 }
-```
 
 ## Editor Configuration
 
