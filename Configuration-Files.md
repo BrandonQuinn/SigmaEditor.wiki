@@ -53,6 +53,7 @@ This is a big one, each scene has no real assets included other than image for t
 		}
 	]
 }
+```
 
 ## Editor Configuration
 
