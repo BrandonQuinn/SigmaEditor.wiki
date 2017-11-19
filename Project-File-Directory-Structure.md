@@ -6,6 +6,8 @@ cwd/assets/images
 cwd/assets/images/textures
 cwd/assets/images/decals
 cwd/assets/sounds
+cwd/scenes/*
+cwd/scenes/*/images
 cwd/logs
 ```
 
@@ -13,4 +15,5 @@ cwd/logs
 
 ```
 cwd/project.config
+cwd/scenes/*/scene.config
 ```
