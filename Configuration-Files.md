@@ -41,12 +41,6 @@ This is a big one, each scene has no real assets included other than image for t
 					"filename": string, 
 					"xpos": float, "ypos": float
 				}
-			],
-			"spawnPoints": [
-				{
-					"team": integer, 
-					"xpos": float, "ypos": float
-				}
 			]
 		}
 	]
